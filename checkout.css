@@ -1,0 +1,265 @@
+@import url('https://fonts.googleapis.com/css2?family=Acme&family=Caveat:wght@500&family=Inter:wght@700&family=Kalam&family=Lily+Script+One&family=Open+Sans&family=Pacifico&family=Poppins:wght@300;400;500;600;700;800&family=Preahvihear&family=Raleway:wght@300&family=Readex+Pro&family=Roboto+Slab&family=Roboto:wght@500&family=Sansita:ital,wght@1,800&display=swap');
+
+body{
+    background: #E9B384;
+}
+
+#Soda_Cup{
+    width: 155.92px;
+    height: 160.97px;
+    left: 220px;
+    top: 464.74px;
+    position: absolute;
+    transform: rotate(-14.58deg);
+    transform-origin: 0 0;
+}
+
+#Glass_Drink{
+    width: 115.64px;
+    height: 115.72px;
+    left: 1250px;
+    top: 200px;
+    position: absolute;
+    transform: rotate(0deg);
+    transform-origin: 0 0;
+    filter: blur(4px);
+}
+
+#Drumstick{
+    width: 136px;
+    height: 140px;
+    left: 570px;
+    top: 150px;
+    position: absolute;
+    transform: rotate(-143.51deg);
+    transform-origin: 0 0;
+}
+
+#Soda_Can{
+    width: 135px;
+    height: 132px;
+    left: 1200.51px;
+    top: 469.56px;
+    position: absolute;
+    transform: rotate(66.11deg);
+    transform-origin: 0 0;
+}
+
+#Donut{
+    width: 130px;
+    height: 128px;
+    left: 91px;
+    top: 139px;
+    position: absolute;
+    filter: blur(4px);
+}
+
+.paybox{
+    margin-left: 560px;
+}
+
+.chout{
+    margin-top: 120px;
+    width: 370px;
+    height: 495px;
+    background-color: #F79400;
+    border-radius: 10px;
+    padding: 7px 10px;
+}
+
+h1{
+    margin-top: 9px;
+    padding-bottom: 10px;
+    text-align: center;
+    font-size: 30px;
+    font-family: Lily Script One;
+    border-bottom: 1px solid #333;
+    border-bottom-style: dashed;
+}
+
+.div1{
+    padding-bottom: 20px;
+    padding-left: 27px;
+    font-family: 'Acme';
+    font-size: 18px;
+}
+
+#text{
+    padding-left: 10px;
+    width: 285px;
+    height: 30px;
+    border-radius: 50px;
+    border: none;
+    outline: none;
+}
+
+.div2{
+    padding-bottom: 33px;
+    padding-left: 27px;
+    font-family: 'Acme';
+    font-size: 18px;
+    border-bottom: 1px solid #333;
+    border-bottom-style: dashed;
+}
+
+.paymethod{
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    margin-right: 300px;
+    margin-top: -40px;
+    padding-top: 40px;
+    scale: 40%;
+}
+
+.paymethod img{
+    border-radius: 20px;
+}
+
+.option_item{
+    padding-right: 80px;
+}
+
+.checkbox1{
+    position: absolute;
+    display: none;
+}
+
+.checkbox2{
+    position: absolute;
+    display: none;
+    
+}
+
+.checkbox1:checked ~ .option_inner{
+    border: 5px solid white;
+    border-radius: 25px;
+    height: 163.6px;
+}
+
+.checkbox2:checked ~ .option_inner{
+    border: 6px solid white;
+    border-radius: 25px;
+    height: 157px;
+}
+
+.order{
+    margin-left: 60px;
+    margin-top: 15px;
+}
+
+.cancel{
+    width: 100px;
+    height: 30px;
+    border: none;
+    margin-right: 40px;
+    border-radius: 8px;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    background-color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    transition-property: background color;
+}
+
+.cancel:hover{
+    color: white;
+    background-color: #333;
+}
+
+.ordernow{
+    width: 100px;
+    height: 30px;
+    border: none;
+    border-radius: 8px;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    background-color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    transition-property: background color;
+}
+
+.ordernow:hover{
+    color: white;
+    background-color: #333;
+}
+
+.ordcomted{
+    margin-top: -621px;
+    margin-left: -150px;
+}
+
+.thkbox{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    margin-top: -8px;
+    margin-left: -418px;
+    background-color: rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+
+section.active .thkbox{
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.thkbox2{
+    position: absolute;
+    max-width: 380px;
+    margin-left: 135px;
+    margin-top: 200px;
+    background-color: white;
+    border-radius: 20px;
+    text-align: center;
+    padding: 20px;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s ease;
+    transform: scale(1.2);
+}
+
+section.active .thkbox2{
+    opacity: 1;
+    pointer-events: auto;
+    transform: scale(1);
+}
+
+.fa-sharp{
+    scale: 350%;
+    padding: 20px;
+    color: #F79400;
+}
+
+#ordercomplete{
+    font-family: 'Inter';
+}
+
+#tu{
+    font-family: sans-serif;
+}
+
+#btnok{
+    width: 90px;
+    height: 30px;
+    padding: 6px;
+    border: 1px solid #333;
+    border-radius: 8px;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    background-color: #FFE710;
+    cursor: pointer;
+    transition: 0.3s;
+    transition-property: background color;
+}
+
+#btnok:hover{
+    color: white;
+    background-color: #333;
+}

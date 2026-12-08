@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Food Hub</title>
+    <link rel="stylesheet" href="services_style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <header>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Lily+Script+One&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+        <a href="home.html" class="logoLink"><h2 class="logo">Food Hub</h2></a>
+
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@700&family=Lily+Script+One&family=Poppins:wght@300;400;500;600;700;800&family=Readex+Pro&family=Roboto:wght@500&family=Sansita:ital,wght@1,800&display=swap" rel="stylesheet">
+        
+        <div class="search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input placeholder="    Search . . ." type="search">
+            <button>Search</button>
+        </div>
+
+        <div class="profile">
+            <img src="header_image/3135715.png" alt="profile" title="profile" class="img1" onclick="menuToggle();">
+        </div>
+
+        <div class="pfbox">
+            <img src="header_image/3135715.png" class="pfimg">
+            <div class="pfName">
+                <p class="Name">Luffy</p>
+                <a href="#" class="manage">Manage your profile</a>
+            </div>
+            <hr>
+            <div class="pfbody">
+                <div class="set"><a href="#" class="setting"><i class="fa-solid fa-gear"></i>Setting</a></div>
+                <a href="#" class="help"><i class="fa-solid fa-circle-info"></i>Help & Support</a>
+            </div>
+            <hr>
+            <div class="pffooter">
+                <a href="landing_page.html" class="logout"><i class="fa-solid fa-arrow-right-from-bracket"></i>Log out</a>
+            </div>
+            
+        </div>
+    </header>
+
+    <script>
+
+        function menuToggle(){
+            const toggleMenu = document.querySelector(".pfbox");
+            toggleMenu.classList.toggle("active")
+        }  
+
+    </script>
+    
+    <div class="containner">
+        <div class="navigation">
+            <ul class="link">
+                <li><a href="home.html" class="other"><i class="fa-solid fa-house"></i>Home</a></li>
+                <li><a href="services.html" class="serbg"><i class="fa-solid fa-bell-concierge"></i>Services</a></li>
+                <li><a href="aboutus.html" class="other"><i class="fa-solid fa-address-card"></i>About Us</a></li>
+            </ul>
+            <img src="header_image/deli-boy.webp" class="deliboy">
+        </div>
+    </div>
+
+    
+    <div class="servicebox">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Acme&family=Archivo+Black&family=Caveat:wght@500&family=Inter:wght@700&family=Kalam&family=Lily+Script+One&family=Open+Sans&family=Pacifico&family=Poppins:wght@300;400;500;600;700;800&family=Preahvihear&family=Raleway:wght@300&family=Readex+Pro&family=Roboto+Slab&family=Roboto:wght@500&family=Sansita:ital,wght@1,800&display=swap" rel="stylesheet">
+        <h2 id="serlogo2">SERVICES</h2>
+        <h2 id="serlogo3">SERVICES</h2>
+
+        <div class="svg1">
+            <svg id="sw-js-blob-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="sw-gradient" x1="0" x2="1" y1="1" y2="0">
+                        <stop id="stop1" stop-color="rgba(128, 172, 182, 1)" offset="0%"></stop>
+                        <stop id="stop2" stop-color="rgba(128, 172, 182, 1)" offset="100%"></stop>
+                    </linearGradient>
+                </defs>
+                <path fill="url(#sw-gradient)" d="M7.3,-15.6C8.6,-10.6,8.1,-7,11.1,-4C14,-1,20.5,1.4,22,4.4C23.5,7.4,20.1,10.9,16.8,14.5C13.6,18.1,10.5,21.7,6.4,23.9C2.2,26.1,-2.9,26.9,-9.7,27.4C-16.4,28,-24.7,28.3,-29.9,24.6C-35.1,21,-37.2,13.3,-32.9,8C-28.5,2.7,-17.7,-0.2,-14.3,-6.1C-10.9,-11.9,-14.9,-20.7,-13.8,-25.7C-12.6,-30.7,-6.3,-32,-1.6,-29.4C3,-26.9,6.1,-20.5,7.3,-15.6Z" width="100%" height="100%" transform="translate(50 50)" stroke-width="0" style="transition: all 0.3s ease 0s;" stroke="url(#sw-gradient)"></path>
+            </svg>
+        </div>
+        
+        <img src="header_image/online-shop.webp" class="onlineshop">
+
+        <div id="serp">
+            <p>Food Hub makes mealtime easy and delicious with its online food delivery service. Choose from a variety of tasty dishes, all delivered right to your door.</p>
+            <p>Ordering is simple and quick, so you can enjoy your favorite meals hassle-free. Discover the convenience and flavor of Food Hub today!</p>
+        </div>
+
+        <img src="header_image/why.png" class="whyimg">
+
+        <div class="whyTitle">
+            <h2 id="whyTitle1">WHY FOOD HUB ?</h2>
+            <h2 id="whyTitle2">WHY FOOD HUB ?</h2>
+        </div>
+        
+        <div class="whyPh">
+            <p id="whyp">Ordering food from Food Hub is really easy. You can just use our simple website to pick the food you like. Whether you want your usual yummy food or want to try new things, our easy ordering makes it quick. You don't have to deal with hard forms or waiting a long time – at Food Hub, we make sure getting your food is simple and fast.</p>
+            <p id="whyp">Our easy website lets you pick what you like, add special things if you want, and pay without any trouble. After you order, you can just relax because our team is busy making your food really good. From the beginning to the end, we want things to be simple, so when you use Food Hub, you'll find it's easy and you're happy with what you get.</p>
+        </div>
+        
+        <img src="header_image/delivery-man.webp" class="deliman">
+        <ul type="none" id="whylist">
+            <li><i class="fa-solid fa-check"></i>Ordering is easy and quick</li>
+            <li><i class="fa-solid fa-check"></i>You can choose what you like</li>
+            <li><i class="fa-solid fa-check"></i>Many types of food to pick from</li>
+            <li><i class="fa-solid fa-check"></i>Quick delivery to minimize waiting times</li>
+            <li><i class="fa-solid fa-check"></i>High-quality and delicious meals</li>
+            <li><i class="fa-solid fa-check"></i>Focus on customer satisfaction and simplicity</li>
+        </ul>
+
+        <div class="findusBox">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Inter:wght@700&family=Lily+Script+One&family=Poppins:wght@300;400;500;600;700;800&family=Preahvihear&family=Raleway:wght@300&family=Readex+Pro&family=Roboto:wght@500&family=Sansita:ital,wght@1,800&display=swap" rel="stylesheet">
+        
+        <div class="findusgp">
+            <h2 class="findus">Find us in these cities!</h2>
+            <h2 class="findus1">Find us in these cities!</h2>
+        </div>
+        
+        <div class="finduscity">
+            <div class="col1">
+                <div id="over">
+                    <img src="header_image/yangon2.jpg" id="m1">
+                    <p class="mbox">Yangon</p>
+                </div>
+                <div id="over">
+                    <img src="header_image/naypyidaw1.jpg" id="m1">
+                    <p class="mbox">Naypyidaw</p>
+                </div>
+            </div>
+
+            <div class="col1">
+                <div id="over">
+                    <img src="header_image/mawlamyine1.jpg" id="m1">
+                    <p class="mbox">Mawlamyine</p>
+                </div>
+                <div id="over">
+                    <img src="header_image/taungyi2.jpg" id="m1">
+                    <p class="mbox">Taungyi</p>
+                </div>
+            </div>
+            
+            <div class="col1">
+                <div id="over">
+                    <img src="header_image/mandalay1.jpg" id="m1">
+                    <p class="mbox">Mandalay</p>
+                </div>
+                <div id="over">
+                    <img src="header_image/kalaw1.jpg" id="m1">
+                    <p class="mbox">Kalaw</p>
+                </div>
+            </div>
+            
+            <div class="col1">
+                <div id="over">
+                    <img src="header_image/mudon1.jpg" id="m1">
+                    <p class="mbox">Mudon</p>
+                </div>
+                <div id="over">
+                    <img src="header_image/pyinoolwin1.jpg" id="m1">
+                    <p class="mbox">Pyinoolwin</p>
+                </div>
+            </div>
+            
+            <div class="col1">
+                <div id="over">
+                    <img src="header_image/thaton.jpg" id="m1">
+                    <p class="mbox">Thaton</p>
+                </div>
+                <div id="over">
+                    <img src="header_image/lashio.jpg" id="m1">
+                    <p class="mbox">Lashio</p>
+                </div>
+            </div>
+            
+            <div class="col1">
+                <div id="over">
+                    <img src="header_image/thanbyuzayat.jpg" id="m1">
+                    <p class="mbox">Thanbyuzayat</p>
+                </div>
+                <div id="over">
+                    <img src="header_image/pha-an.jpg" id="m1">
+                    <p class="mbox">Hpa-an</p>
+                </div>
+            </div>
+            
+            <div class="col2">
+                <div class="tuned">Stay Tuned</div>
+                <div class="soon">MORE CITY COMING SOON !</div>
+            </div>
+            
+        </div>
+        </div>
+        
+
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Inter:wght@700&family=Lily+Script+One&family=Open+Sans&family=Poppins:wght@300;400;500;600;700;800&family=Preahvihear&family=Raleway:wght@300&family=Readex+Pro&family=Roboto:wght@500&family=Sansita:ital,wght@1,800&display=swap" rel="stylesheet">
+
+
+        
+        
+
+        <div class="footerbox">
+            <div class="contactbox">
+                <div class="solink">
+                    <a href="#" class="s"><i class="fa-brands fa-facebook"></i></a>
+                </div>
+                <div class="solink">
+                    <a href="#" class="s"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+                <div class="solink">
+                    <a href="#" class="s"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+                <div class="solink">
+                    <a href="#" class="s"><i class="fa-solid fa-paper-plane"></i></a>
+                </div>
+                <div class="solink">
+                    <a href="#" class="s"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <h2 class="foodlogo">Food Hub</h2>
+            <p class="copyright">&copy;&nbsp;2023Copyright:Foodhub.com</p>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

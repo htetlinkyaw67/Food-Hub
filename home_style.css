@@ -1,0 +1,505 @@
+body{
+    background: #E9B384;
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+header{
+    height: 70px;
+    background-color: #F79400;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.logo{
+    width: 289px;
+    left: 23px;
+    margin-top: 40px;
+    margin-left: -20px;
+    text-align: center;
+    color: black;
+    font-size: 48px;
+    font-family: Lily Script One;
+    font-weight: 400;
+}
+
+.logoLink{
+    text-decoration: none;
+}
+
+.search{
+    width: 350px;
+    border: 1px solid #000;
+    border-radius: 20px;
+    padding-left: 15px;
+    color: #000;
+    background-color: white;
+}
+
+.search input{
+    border: none;
+    font-family: 'Inter';
+    padding: 10px 10px;
+    outline: none;
+    cursor: text;
+}
+
+.search button{
+    border: none;
+    font-family: 'Inter';
+    background-color: goldenrod;
+    float: right;
+    padding: 10px 20px;
+    border-radius: 20px;
+    transition: 0.3s;
+    transition-property: background color;
+}
+
+.search button:hover{
+    background-color: #333;
+    color: white;
+}
+
+.img1{
+    width: 68px;
+    height: 68px;
+    left: 1326px;
+    top: 19px;
+    border-radius: 9999px;
+    border: 0.50px black solid;
+    cursor: pointer;
+}
+
+.profile{
+    padding-right: 20px;
+    margin-top: 5px;
+}
+
+.pfbox{
+    position: fixed;
+    margin-top: 350px;
+    margin-left: 1235px;
+    width: 250px;
+    height: 250px;
+    border-radius: 20px;
+    background-color: whitesmoke;
+    box-shadow: 0 0 10px #333;
+    padding: 10px;
+    visibility: hidden;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.pfbox.active{
+    visibility: visible;
+    opacity: 1;
+}
+
+.pfimg{
+    width: 80px;
+    border-radius: 50%;
+    border: 1px solid #333;
+}
+
+.pfName{
+    margin-top: -80px;
+    margin-left: 95px;
+}
+
+.Name{
+    font-family: 'Inter';
+    font-size: 17px;
+    margin-bottom: 14px;
+}
+
+.manage{
+    text-decoration: none;
+    font-family: sans-serif;
+    font-size: 14px;
+    font-weight: lighter;
+    color: #333;
+    transition: all 0.3s;
+}
+
+.manage:hover{
+    color: #F79400;
+    text-decoration: underline;
+}
+
+hr{
+    margin-top: 15px;
+}
+
+.pfbody{
+    font-family: sans-serif;
+    padding-top: 15px;
+    padding-left: 10px;
+    padding-bottom: 10px;
+}
+
+.set{
+    padding-bottom: 20px;
+}
+
+.setting{
+    color: #333;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.setting:hover{
+    color: #F79400;
+}
+
+.help{
+    color: #333;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.help:hover{
+    color: #F79400;
+}
+
+.pfbody i{
+    margin-right: 10px;
+}
+
+.pffooter{
+    font-family: sans-serif;
+    font-weight: bold;
+    padding-top: 10px;
+    padding-left: 10px;
+    font-size: 18px;   
+    padding-bottom: 10px;
+    transition: all 0.3s;
+}
+
+.pffooter:hover{
+    border-radius: 10px;
+    background-color: #F79400;
+}
+
+.logout{
+    text-decoration: none;
+    color: #333;
+    transition: 0.3s;
+}
+
+.logout:hover{
+    color: white;
+}
+
+.pffooter i{
+    margin-right: 10px;
+}
+
+.cart{
+    display: flex;
+    align-items: center;
+    letter-spacing: 15px;
+}
+
+.fa-solid{
+    columns: goldenrod;
+}
+
+.containner{
+    display: flex;
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.navigation{
+    width: 15%;
+    height: 80%;
+    border-radius: 10px;
+    background-color: white;
+    position: fixed;
+    top: 125px;
+    z-index: 1;
+}
+
+.link{
+    border-bottom: 1px solid #333;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.link li{
+    font-family: 'Inter';
+    font-weight: 500;
+    font-size: 18px;
+    padding: 25px 0;
+    list-style-type: none;
+}
+
+.link li .other{
+    color: #000;
+    text-decoration: none;
+    transition: 0.2s;
+    transition-property: color;
+}
+
+.link li .other:hover{
+    color: #F79400;
+}
+
+.link li:hover{
+    border-right: 2px solid #F79400;
+}
+
+.link i{
+    margin-right: 10px;
+}
+
+.link .hbg{
+    color: #F79400;
+    text-decoration: none;
+}
+
+.deliboy{
+    margin-left: -110px;
+    margin-top: -80px;
+    scale: 60%;
+}
+
+.bgfoods{
+    background-color: #E9B384;
+    height: 75px;
+    position: sticky;
+    top: 14%;
+    z-index: 1;
+}
+
+.foods{
+    margin-left: 237px;
+    margin-top: 30px;
+    position: fixed;
+}
+
+.foods a{
+    color: #333;
+    font-family: 'Inter';
+    text-decoration: none;
+    padding: 10px;
+    background-color: white;
+    border-radius: 10px;
+    transition: 0.3s;
+    transition-property: background color;
+}
+.foods a:hover{
+    color: white;
+    background-color: #333;
+}
+
+#all{
+    color: white;
+    background-color: #333;
+}
+
+#root{
+    width: 60%;
+    display: grid;
+    margin-left: 248px;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 20px;
+    margin-top: -11px;
+}
+
+.sidebar{
+    width: 20%;
+    height: 535px;
+    border-radius: 10px;
+    background-color: white;
+    margin-left: 31px;
+    padding: 15px;
+    text-align: center;
+    position: fixed;
+    left: 1154px;
+    top: 125px;
+    z-index: 1;
+    font-family: sans-serif;
+}
+
+.head{
+    background-color: goldenrod;
+    border-radius: 5px;
+    height: 40px;
+    padding: 10px;
+    margin-bottom: 20px;
+    font-family: 'Inter';
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0px;
+}
+
+.head .mycart{
+    color: white;
+    font-size: x-large;
+}
+
+.foot{
+    display: flex;
+    font-family: 'Inter';
+    justify-content: space-between;
+    padding: 10px 0px;
+    border-top: 1px solid #333;
+    position: sticky;
+    top: 630px;
+    bottom: 10px;
+    height: 70px;
+}
+
+.chot{
+    position: sticky;
+    bottom: 30px;
+}
+
+.checkout{
+    margin-top: 320px;
+    background-color: goldenrod;
+    border-radius: 5px;
+    border: none;
+    height: 35px;
+    width: 90px;
+    font-family: 'Inter';
+    cursor: pointer;
+    transition: 0.3s;
+    transition-property: background color;
+}
+
+button:hover{
+    background-color: #333;
+    color: white;
+
+}
+
+.box{
+    height: 200px;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #333;
+    background-color: white;
+    border-radius: 15px;
+    padding: 15px;
+    transition: 0.3s ;
+}
+
+.box:hover{
+    box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.25);
+    scale: 105%;
+}
+
+.img-box{
+    width: 100%;
+    height: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.images{
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.botton{
+    margin-top: 20px;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    height: 110px;
+}
+
+.title{
+    text-align: center;
+    margin-top: 0px;
+}
+
+h2{
+    font-size: 20px;
+    color: #F79400;
+    text-align: center;
+    margin-top: -10px;
+}
+
+.addbutton{
+    font-family: 'Inter';
+    width: 100%;
+    position: relative;
+    border: none;
+    border-radius: 5px;
+    background-color: goldenrod;
+    padding: 7px 25px;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s;
+    transition-property: background;
+}
+
+.addbutton:hover{
+    background-color: #333;
+}
+
+.maxheight{
+    max-height: 370px;
+    overflow-y: scroll;
+}
+
+.maxheight::-webkit-scrollbar {
+    display: none;
+}
+
+.cart-item{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    background-color: white;
+    border-bottom: 1px solid #aaa;
+    border-radius: 3px;
+    margin: 10px 10px;
+}
+
+.row-img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+    border: 1px solid goldenrod;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rowimg{
+    max-width: 43px;
+    max-height: 43px;
+    border-bottom: 50%;
+    border-radius: 50%;
+}
+
+.fa-trash:hover{
+    cursor: pointer;
+    color: #333;
+}

@@ -1,0 +1,535 @@
+body{
+    background: #E9B384
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+header{
+    height: 70px;
+    background-color: #F79400;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.logo{
+    width: 289px;
+    left: 23px;
+    top: 23px;
+    margin-left: -20px;
+    text-align: center;
+    color: black;
+    font-size: 48px;
+    font-family: Lily Script One;
+    font-weight: 400;
+}
+
+.logoLink{
+    text-decoration: none;
+}
+
+.search{
+    width: 350px;
+    border: 1px solid #000;
+    border-radius: 20px;
+    padding-left: 15px;
+    color: #000;
+    background-color: white;
+}
+
+.search input{
+    border: none;
+    font-family: 'Inter';
+    padding: 10px 10px;
+    outline: none;
+    cursor: text;
+}
+
+.search button{
+    border: none;
+    font-family: 'Inter';
+    background-color: goldenrod;
+    float: right;
+    padding: 10px 20px;
+    border-radius: 20px;
+    transition: 0.3s;
+    transition-property: background color;
+}
+
+.search button:hover{
+    background-color: #333;
+    color: white;
+}
+
+.img1{
+    width: 68px;
+    height: 68px;
+    left: 1326px;
+    top: 19px;
+    border-radius: 9999px;
+    border: 0.50px black solid;
+    cursor: pointer;
+}
+
+.profile{
+    padding-right: 20px;
+    margin-top: 5px;
+}
+
+.pfbox{
+    position: fixed;
+    margin-top: 350px;
+    margin-left: 1235px;
+    width: 250px;
+    height: 250px;
+    border-radius: 20px;
+    background-color: whitesmoke;
+    box-shadow: 0 0 10px #333;
+    padding: 10px;
+    visibility: hidden;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.pfbox.active{
+    visibility: visible;
+    opacity: 1;
+}
+
+.pfimg{
+    width: 80px;
+    border-radius: 50%;
+    border: 1px solid #333;
+}
+
+.pfName{
+    margin-top: -80px;
+    margin-left: 95px;
+}
+
+.Name{
+    font-family: 'Inter';
+    font-size: 17px;
+    margin-bottom: 14px;
+}
+
+.manage{
+    text-decoration: none;
+    font-family: sans-serif;
+    font-size: 14px;
+    font-weight: lighter;
+    color: #333;
+    transition: all 0.3s;
+}
+
+.manage:hover{
+    color: #F79400;
+    text-decoration: underline;
+}
+
+hr{
+    margin-top: 15px;
+}
+
+.pfbody{
+    font-family: sans-serif;
+    padding-top: 15px;
+    padding-left: 10px;
+    padding-bottom: 10px;
+}
+
+.set{
+    padding-bottom: 20px;
+}
+
+.setting{
+    color: #333;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.setting:hover{
+    color: #F79400;
+}
+
+.help{
+    color: #333;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.help:hover{
+    color: #F79400;
+}
+
+.pfbody i{
+    margin-right: 10px;
+}
+
+.pffooter{
+    font-family: sans-serif;
+    font-weight: bold;
+    padding-top: 10px;
+    padding-left: 10px;
+    font-size: 18px;   
+    padding-bottom: 10px;
+    transition: all 0.3s;
+}
+
+.pffooter:hover{
+    border-radius: 10px;
+    background-color: #F79400;
+}
+
+.logout{
+    text-decoration: none;
+    color: #333;
+    transition: 0.3s;
+}
+
+.logout:hover{
+    color: white;
+}
+
+.pffooter i{
+    margin-right: 10px;
+}
+
+.containner{
+    display: flex;
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.navigation{
+    width: 15%;
+    height: 80%;
+    border-radius: 10px;
+    background-color: white;
+    position: fixed;
+    top: 125px;
+    z-index: 1;
+}
+
+.link{
+    border-bottom: 1px solid #333;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.link li{
+    font-family: 'Inter';
+    font-weight: 500;
+    font-size: 18px;
+    padding: 25px 0;
+    list-style-type: none;
+}
+
+
+.link li .other{
+    color: #000;
+    text-decoration: none;
+    transition: 0.2s;
+    transition-property: color;
+}
+
+.link li .other:hover{
+    color: #F79400;
+}
+
+.link li:hover{
+    border-right: 2px solid #F79400;
+}
+
+.link i{
+    margin-right: 10px;
+}
+
+.serbg{
+    text-decoration: none;
+    color: #F79400;
+}
+
+.deliboy{
+    margin-left: -110px;
+    margin-top: -80px;
+    scale: 60%;
+}
+
+.servicebox{
+    margin-top: -30px;
+    width: 78%;
+    height: 2500px;
+    margin-left: 18%;
+    border-radius: 20px;
+    border: 1px solid #333;
+    background-color: #ffd3ab;
+    padding: 15px;
+    overflow: hidden;
+}
+
+#serlogo2{
+    margin-left: 538px;
+    font-size: 80px;
+    font-weight: 400;
+    font-family: 'Archivo Black';
+    color: #F79400;
+    -webkit-text-stroke: 3px #333;
+    letter-spacing: 3.5px;
+}
+
+#serlogo3{
+    margin-top: -180px;
+    margin-left: 530px;
+    font-size: 80px;
+    font-weight: 400;
+    font-family: 'Archivo Black';
+    color: white;
+    -webkit-text-stroke: 3px #333;
+    letter-spacing: 3.5px;
+}
+
+.svg1{
+    width: 800px;
+    margin-top: -330px;
+    margin-bottom: -220px;
+}
+
+.onlineshop{
+    margin-left: 150px;
+    margin-top: -600px;
+    width: 400px;
+}
+
+#serp{
+    width: 500px;
+    font-family: sans-serif;
+    margin-left: 620px;
+    margin-top: -300px;
+    margin-bottom: 330px;
+    line-height: 22px;
+}
+
+.whyimg{
+    width: 700px;
+    margin-left: 490px;
+}
+
+.whyTitle{
+    padding: 100px 50px 50px 50px;
+    margin-top: -580px;
+    scale: 90%;
+}
+
+#whyTitle1{
+    margin-top: 100px;
+    margin-left: 6px;
+    font-size: 50px;
+    font-weight: 400;
+    font-family: 'Archivo Black';
+    color: #F79400;
+    -webkit-text-stroke: 2px #333;
+    letter-spacing: 1px;
+}
+
+#whyTitle2{
+    margin-top: -115px;
+    font-size: 50px;
+    font-weight: 400;
+    font-family: 'Archivo Black';
+    color: white;
+    -webkit-text-stroke: 2px #333;
+    letter-spacing: 1px;
+}
+
+.whyPh{
+    margin-top: -70px;
+    width: 500px;
+    margin-left: 50px;
+}
+
+#whyp{
+    margin-left: 20px;
+    margin-right: 20px;
+    font-family: sans-serif;
+    line-height: 22px;
+}
+
+.deliman{
+    width: 530px;
+    margin-left: 50px;
+}
+
+#whylist{
+    margin-left: 600px;
+    margin-top: -350px;
+    font-family: sans-serif;
+    font-size: 20px;
+    line-height: 34px;
+    margin-bottom: 190px;
+}
+
+#whylist li i{
+    scale: 140%;
+    padding-right: 10px;
+    color: red;
+}
+
+.findusBox{
+    width: 100%;
+    height: 500px;
+    background-color: rgb(180, 214, 221);
+    padding: 15px 0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.findusgp{
+    margin-top: -20px;
+    margin-left: 25px;
+    scale: 105%;
+}
+
+.findus{
+    font-family: sans-serif;
+    color: #F79400;
+    font-size: 35px;
+    -webkit-text-stroke: 0.7px #333;
+    margin-bottom: -5px;
+    margin-left: 33px;
+}
+
+.findus1{
+    font-family: sans-serif;
+    color: white;
+    font-size: 35px;
+    -webkit-text-stroke: 0.7px #333;
+    margin-top: -43px;
+    margin-bottom: -5px;
+    margin-left: 30px;
+}
+
+.finduscity{
+    display: flex;
+    overflow-x: scroll;
+}
+
+.finduscity::-webkit-scrollbar {
+    display: none;
+}
+
+.col1{
+    scale: 85%;
+}
+
+#over{
+    width: 350px;
+    height: 230px;
+    margin-right: -35px;
+    margin-bottom: 20px;
+    border: 1px solid #333;
+    border-radius: 15px;
+    box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+}
+
+#m1{
+    width: 350px;
+    border-radius: 15px;
+    transition: scale 400ms;
+}
+
+#m1:hover{
+    scale: 110%;
+    z-index: 0;
+}
+
+.mbox{
+    margin-top: -45px;
+    font-family: 'Open Sans';
+    font-size: 17px;
+    color: none;
+    position: sticky;
+    text-align: center;
+    background-color: white;
+    font-weight: bold;
+    letter-spacing: 1px;
+    width: 135px;
+    height: 30px;
+    border-radius: 10px;
+    margin-left: 5px;
+    padding-top: 2px;
+}
+
+.col2{
+    padding-left: 40px;
+    padding-top: 90px;
+    margin-right: 150px;
+}
+
+.tuned{
+    font-family: 'Archivo Black';
+    font-size: 25px;
+    color: red;
+}
+
+.soon{
+    color: transparent;
+    -webkit-text-stroke: 2px #333;
+    font-family: 'Archivo Black';
+    font-size: 50px;
+}
+
+.footerbox{
+    width: 1500px;
+    height: 250px;
+    background-color: #f19e9e;
+    margin-top: 70px;
+    margin-left: -20px;
+}
+
+.contactbox{
+    padding: 40px 0;
+    display: flex;
+    margin-left: 472px
+}
+
+.solink{
+    padding-right: 25px;
+}
+
+.s{
+    background-color: white;
+    border-radius: 50%;
+    padding: 10px;
+    color: rgb(128, 172, 182);
+    transition: all 0.3s;
+}
+
+.s:hover{
+    background-color: rgb(128, 172, 182);
+    color: white;
+}
+
+.foodlogo{
+    margin-top: 30px;
+    margin-left: 525px;
+    color: black;
+    font-size: 45px;
+    font-family: Lily Script One;
+    font-weight: 400;
+}
+
+.copyright{
+    margin-top: -35px;
+    margin-left: 510px;
+    font-family: sans-serif;
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Food Hub</title>
+    <link rel="stylesheet" href="checkout.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+    <img src="landing_image/Soda_Cup.png" id="Soda_Cup">
+    <img src="landing_image/Glass_Drink.png" id="Glass_Drink">
+    <img src="landing_image/Drumstick.png" id="Drumstick">
+    <img src="landing_image/Soda_Can.png" id="Soda_Can">
+    <img src="landing_image/Donut.png" id="Donut">
+
+    <section>
+        <div class="paybox">
+            <div class="chout">
+                <link rel="preconnect" href="https://fonts.googleapis.com">
+                <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+                <link href="https://fonts.googleapis.com/css2?family=Lily+Script+One&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+                <h1>Check Out</h1>
+    
+                <div class="div1">
+                    <label>Enter your name</label><br>
+                    <input type="text" id="text" required>
+                </div>
+                
+                <div class="div1">
+                    <label>Enter your phone number</label><br>
+                    <input type="text" id="text" required>
+                </div>
+    
+                <div class="div1">
+                    <label>Enter your full address</label><br>
+                    <input type="text" id="text" required>
+                </div>
+    
+                <div class="div2">
+                    <label>Choose payment method</label><br>
+                    <div class="paymethod">
+                        <label class="option_item">
+                            <input type="checkbox" class="checkbox1">
+                            <div class="option_inner">
+                                <img src="header_image/kpay.png" id="kpay" title="Kpay">
+                            </div>
+                        </label>
+    
+                        <label class="option_item">
+                            <input type="checkbox" class="checkbox2">
+                            <div class="option_inner">
+                                <img src="header_image/wavepay.png" id="wavepay" title="wavepay">
+                            </div>
+                        </label>
+                        
+                    </div>
+                </div>
+                
+                <div class="order">
+                    <a href="home.html"><button class="cancel">Cancel</button></a>
+                    <button class="ordernow">Order now!</button>
+                </div>
+                
+            </div>
+
+            <div class="ordcomted">
+                <div class="thkbox"></div>
+            <div class="thkbox2">
+                <i class="fa-sharp fa-regular fa-circle-check"></i>
+                <h2 id="ordercomplete">Order Completed</h2>
+                <h4 id="tu">Thank you for ordering food from FOOD HUB. Your order will reach you in a few minutes.</h4>
+                <a href="home.html"><button id="btnok">OK</button></a>
+            </div>
+            </div>
+            
+
+        </div>
+
+    </section>
+
+    <script>
+        const section = document.querySelector("section"),
+            thkbox = document.querySelector(".thkbox"),
+            ordernow = document.querySelector(".ordernow"),
+            btnok = document.querySelector("#btnok");
+
+        ordernow.addEventListener("click", () => section.classList.add("active"));
+    </script>
+
+</body>
+</html>

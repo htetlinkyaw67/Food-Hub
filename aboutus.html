@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Food Hub</title>
+    <link rel="stylesheet" href="aboutus_style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <header>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Lily+Script+One&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+        <a href="home.html" class="logoLink"><h2 class="logo">Food Hub</h2></a>
+
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@700&family=Lily+Script+One&family=Poppins:wght@300;400;500;600;700;800&family=Readex+Pro&family=Roboto:wght@500&family=Sansita:ital,wght@1,800&display=swap" rel="stylesheet">
+        
+        <div class="search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input placeholder="    Search . . ." type="search">
+            <button>Search</button>
+        </div>
+
+        <div class="profile">
+            <img src="header_image/3135715.png" alt="profile" title="profile" class="img1" onclick="menuToggle();">
+        </div>
+
+        <div class="pfbox">
+            <img src="header_image/3135715.png" class="pfimg">
+            <div class="pfName">
+                <p class="Name">Luffy</p>
+                <a href="#" class="manage">Manage your profile</a>
+            </div>
+            <hr>
+            <div class="pfbody">
+                <div class="set"><a href="#" class="setting"><i class="fa-solid fa-gear"></i>Setting</a></div>
+                <a href="#" class="help"><i class="fa-solid fa-circle-info"></i>Help & Support</a>
+            </div>
+            <hr>
+            <div class="pffooter">
+                <a href="landing_page.html" class="logout"><i class="fa-solid fa-arrow-right-from-bracket"></i>Log out</a>
+            </div>
+            
+        </div>
+        
+    </header>
+
+    <script>
+
+        function menuToggle(){
+            const toggleMenu = document.querySelector(".pfbox");
+            toggleMenu.classList.toggle("active")
+        }  
+
+    </script>
+    
+    <div class="containner">
+        <div class="navigation">
+            <ul class="link">
+                <li><a href="home.html" class="other"><i class="fa-solid fa-house"></i>Home</a></li>
+                <li><a href="services.html" class="other"><i class="fa-solid fa-bell-concierge"></i>Services</a></li>
+                <li><a href="aboutus.html" class="abtus"><i class="fa-solid fa-address-card"></i>About Us</a></li>
+            </ul>
+            <img src="header_image/deli-boy.webp" class="deliboy">
+        </div>
+    </div>
+
+    <div class="aboutusbox">
+        <img src="header_image/foodshop.png" class="shop">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Acme&family=Archivo+Black&family=Caveat:wght@500&family=Inter:wght@700&family=Kalam&family=Lily+Script+One&family=Open+Sans&family=Pacifico&family=Poppins:wght@300;400;500;600;700;800&family=Preahvihear&family=Raleway:wght@300&family=Readex+Pro&family=Roboto+Slab&family=Roboto:wght@500&family=Sansita:ital,wght@1,800&display=swap" rel="stylesheet">
+        <h2 id="abtlogo2">ABOUT US</h2>
+        <h2 id="abtlogo3">ABOUT US</h2>
+
+        <p class="p1">Foodhub is an online website where you can buy from restaurants in your area. You can have lunch or dinner with pizza, tex-mex sushi Whether you want to eat noodles or something, you can order it from home without having to go out to buy it yourself, helping you save time.</p>
+
+        <p class="p1">Our customers love ordering on Foodhub because it is cheaper and time-saving than ordering from our rival stores.</p>
+
+        <div class="locah">
+            <h2 id="loca">LOCATION</h2>
+            <h2 id="loca2">LOCATION</h2>
+        </div>
+        
+
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2712.2647505428777!2d97.38520753750181!3d16.888210588923453!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c2e971af8489db%3A0x77befc77b793c6f1!2sComputer%20University%20(Thaton)!5e0!3m2!1sen!2smm!4v1693659699270!5m2!1sen!2smm" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+        <p class="p21">The location of our shop is Thanon, Mon State, and the details of the location are listed on the map.</p>
+
+        <div class="teamgp">
+            <h2 id="team1">OUR TEAM</h2>
+            <h2 id="team2">OUR TEAM</h2>
+        </div>
+
+        <div class="membergp1">
+            <div class="member1">
+                <img src="member/htetlinkyaw.jpg" id="pf">
+                <h3 id="name">HTET LIN KYAW</h3>
+                <h4 id="rollno">UCSTT(22-23)-030</h4>
+                <a href="https://www.facebook.com/profile.php?id=100088565771670&mibextid=D4KYlr" id="pacc"><i class="fa-brands fa-facebook" id="acc" title="Facebook"></i></a>
+                <a href="mailto:htetlinkyaw591@gmail.com" id="pacc"><i class="fa-solid fa-envelope" id="acc" title="Gmail"></i></a>
+                <i class="fa-solid fa-phone-flip" id="acc" title="Phone"></i>
+            </div>
+
+            <div class="member1">
+                <img src="member/lwinminkhant.jpg" id="pf">
+                <h3 id="name">LWIN MIN KHANT</h3>
+                <h4 id="rollno">UCSTT(22-23)-004</h4>
+                <a href="https://www.facebook.com/profile.php?id=100086913189797&mibextid=D4KYlr" id="pacc"><i class="fa-brands fa-facebook" id="acc" title="Facebook"></i></a>
+                <a href="mailto:lwinminkhant045@gmail.com" id="pacc"><i class="fa-solid fa-envelope" id="acc" title="Gmail"></i></a>
+                <i class="fa-solid fa-phone-flip" id="acc" title="Phone"></i>
+            </div>
+
+            <div class="member1">
+                <img src="member/winkokotun.jpg" id="pf">
+                <h3 id="name">WIN KOKO TUN</h3>
+                <h4 id="rollno">UCSTT(22-23)-051</h4>
+                <a href="https://www.facebook.com/winkoko.tun.7311?mibextid=D4KYlr" id="pacc"><i class="fa-brands fa-facebook" id="acc" title="Facebook"></i></a>
+                <a href="mailto:winkokotun59@gmail.com" id="pacc"><i class="fa-solid fa-envelope" id="acc" title="Gmail"></i></a>
+                <i class="fa-solid fa-phone-flip" id="acc" title="Phone"></i>
+            </div>
+
+            <div class="member1">
+                <img src="member/thingyanmay.jpg" id="pf">
+                <h3 id="name">THINGYAN MAY</h3>
+                <h4 id="rollno">UCSTT(22-23)-033</h4>
+                <a href="https://www.facebook.com/88thingyan?mibextid=D4KYlr" id="pacc"><i class="fa-brands fa-facebook" id="acc" title="Facebook"></i></a>
+                <a href="mailto:mayt22203@gmail.com" id="pacc"><i class="fa-solid fa-envelope" id="acc" title="Gmail"></i></a>
+                <i class="fa-solid fa-phone-flip" id="acc" title="Phone"></i>
+            </div>
+
+            <div class="member1">
+                <img src="member/thinthirithu.jpg" id="pf">
+                <h3 id="name">THIN THIRI THU</h3>
+                <h4 id="rollno">UCSTT(22-23)-063</h4>
+                <a href="https://www.facebook.com/profile.php?id=100047763252753&mibextid=D4KYlr" id="pacc"><i class="fa-brands fa-facebook" id="acc" title="Facebook"></i></a>
+                <a href="mailto:thiri6833@gmail.com" id="pacc"><i class="fa-solid fa-envelope" id="acc" title="Gmail"></i></a>
+                <i class="fa-solid fa-phone-flip" id="acc" title="Phone"></i>
+            </div>
+        </div>
+
+        <div class="message">
+            <h2 id="mes">REVIEW OUR WEBSITE</h2>
+            <h2 id="mes2">REVIEW OUR WEBSITE</h2>
+        </div>
+
+        <p id="reviewp">Let us know what should we add to our website and what should we fix in our website.<br>Leave us a message and review us by giving the star below.<br>Thank you for visiting our website.</p>
+
+        <div class="review">
+            <h3 class="leavetext">Leave us a message</h3>
+            <input type="text" class="messagebox">
+
+            <h3 class="startext">Give stars</h3>
+            
+            <div class="star-widget">
+                <input type="radio" name="rate" id="rate-5">
+                <label for="rate-5" class="fas fa-star"></label>
+                <input type="radio" name="rate" id="rate-4">
+                <label for="rate-4" class="fas fa-star"></label>
+                <input type="radio" name="rate" id="rate-3">
+                <label for="rate-3" class="fas fa-star"></label>
+                <input type="radio" name="rate" id="rate-2">
+                <label for="rate-2" class="fas fa-star"></label>
+                <input type="radio" name="rate" id="rate-1">
+                <label for="rate-1" class="fas fa-star"></label>
+
+                <div class="btn">
+                    <button type="submit">Post</button>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="ordcomted">
+            <div class="thkbox2">
+                <i class="fa-sharp fa-regular fa-circle-check"></i>
+                <h2 id="ordercomplete">Rating Completed</h2>
+                <h4 id="tu">Thank you for rating for our website.</h4>
+            </div>
+            </div>
+
+            <script>
+                const ordcomted = document.querySelector(".ordcomted"),
+                    thkbox = document.querySelector(".thkbox"),
+                    btn = document.querySelector(".btn"),
+                    btnok = document.querySelector("#btnok");
+        
+                    btn.addEventListener("click", () => ordcomted.classList.add("active"));
+            </script>
+
+        <div class="rwvbox">
+            <h2 class="rh">Reviews</h2>
+
+            <div class="reviewpfbox">
+                <div class="r1">
+                    <i class="fa-solid fa-quote-left" id="quoteleft"></i>
+                    <p class="rp">I tried the seafood pasta at this restaurant, and it was a taste explosion in my mouth! The combination of fresh seafood and perfectly cooked pasta was heavenly.</p>
+                    <div class="pfflex">
+                        <div class="onlypf">
+                            <img src="reviewer/photo_2023-09-10_09-24-06 (2).jpg" class="rpf">
+                        </div>
+                        
+                        <div class="nameNrating">
+                            <h3 class="rname">June</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+
+                <div class="r1">
+                    <i class="fa-solid fa-quote-left" id="quoteleft"></i>
+                    <p class="rp">The burger joint down the street never disappoints. Their juicy burgers are the stuff of dreams. I can't get enough!</p>
+                    <div class="pfflex">
+                        <div class="onlypf">
+                            <img src="reviewer/photo_2023-09-10_09-24-05.jpg" class="rpf">
+                        </div>
+                        
+                        <div class="nameNrating">
+                            <h3 class="rname">Kyaw Kyaw</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+
+                <div class="r1">
+                    <i class="fa-solid fa-quote-left" id="quoteleft"></i>
+                    <p class="rp">I ordered the vegetarian curry at this Indian restaurant, and it was bursting with flavors. Even as a non-vegetarian, I'd order it again in a heartbeat.</p>
+                    <div class="pfflex">
+                        <div class="onlypf">
+                            <img src="reviewer/photo_2023-09-10_09-25-54.jpg" class="rpf">
+                        </div>
+                        
+                        <div class="nameNrating">
+                            <h3 class="rname">Zayar Tun</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+
+                <div class="r1">
+                    <i class="fa-solid fa-quote-left" id="quoteleft"></i>
+                    <p class="rp">This pizza place is a hidden gem! The crust is crispy, the toppings are generous, and the sauce is just the right amount of tangy. I'll be back for more!</p>
+                    <div class="pfflex">
+                        <div class="onlypf">
+                            <img src="reviewer/photo_2023-09-10_09-24-06.jpg" class="rpf">
+                        </div>
+                        
+                        <div class="nameNrating">
+                            <h3 class="rname">Boi Boi</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+
+                <div class="r1">
+                    <i class="fa-solid fa-quote-left" id="quoteleft"></i>
+                    <p class="rp">I had brunch at this cozy cafe, and their avocado toast was Instagram-worthy and delicious. The presentation alone was enough to make my day.</p>
+                    <div class="pfflex">
+                        <div class="onlypf">
+                            <img src="reviewer/photo_2023-09-10_09-29-46 (2).jpg" class="rpf">
+                        </div>
+                        
+                        <div class="nameNrating">
+                            <h3 class="rname">Tun Tun</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+
+                <div class="r1">
+                    <i class="fa-solid fa-quote-left" id="quoteleft"></i>
+                    <p class="rp">The sushi here is top-notch. Fresh, melt-in-your-mouth fish, and the sushi chef's attention to detail really shines through. A sushi lover's paradise!</p>
+                    <div class="pfflex">
+                        <div class="onlypf">
+                            <img src="reviewer/photo_2023-09-10_09-29-45.jpg" class="rpf">
+                        </div>
+                        
+                        <div class="nameNrating">
+                            <h3 class="rname">Theingi</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+
+                <div class="r1">
+                    <i class="fa-solid fa-quote-left" id="quoteleft"></i>
+                    <p class="rp">Tried the BBQ ribs at this spot, and I was blown away. The smoky flavor and tender meat made it a finger-licking experience.</p>
+                    <div class="pfflex">
+                        <div class="onlypf">
+                            <img src="reviewer/photo_2023-09-10_09-29-46 (3).jpg" class="rpf">
+                        </div>
+                        
+                        <div class="nameNrating">
+                            <h3 class="rname">Denny</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+
+                <div class="r1">
+                    <i class="fa-solid fa-quote-left" id="quoteleft"></i>
+                    <p class="rp">I visited this gelato shop, and their pistachio gelato is pure perfection. Creamy, nutty, and utterly irresistible!</p>
+                    <div class="pfflex">
+                        <div class="onlypf">
+                            <img src="reviewer/photo_2023-09-10_09-29-46.jpg" class="rpf">
+                        </div>
+                        
+                        <div class="nameNrating">
+                            <h3 class="rname">Honey Lin</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+        </div>
+        
+        <div class="bgramen">
+            <svg id="sw-js-blob-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="sw-gradient" x1="0" x2="1" y1="1" y2="0">
+                        <stop id="stop1" stop-color="rgba(248, 117, 55, 1)" offset="0%"></stop>
+                        <stop id="stop2" stop-color="rgba(251, 168, 31, 1)" offset="100%"></stop>
+                    </linearGradient>
+                </defs>
+                <path fill="url(#sw-gradient)" d="M13.9,-13.8C21,-14,31.8,-13.9,34.9,-10C37.9,-6.2,33.2,1.5,29,7.9C24.9,14.3,21.3,19.3,16.5,23.2C11.8,27.1,5.9,29.7,2.1,26.8C-1.7,23.9,-3.3,15.4,-7.4,11.3C-11.5,7.2,-17.9,7.6,-21.4,5C-24.9,2.5,-25.5,-3,-23.7,-7.5C-21.9,-12,-17.9,-15.5,-13.5,-16.2C-9.2,-16.9,-4.6,-14.8,-0.6,-14C3.4,-13.2,6.8,-13.6,13.9,-13.8Z" width="100%" height="100%" transform="translate(50 50)" stroke-width="0" style="transition: all 0.3s ease 0s;"></path>
+            </svg>
+        </div>
+        <img src="header_image/remen.webp" class="ramen">
+        <div class="beside-ramen">
+            <h2>YOUR FRIEND</h2>
+            <h2 class="fdhb">FOOD HUB</h2>
+        </div>
+        <div class="beside-ramen1">
+            <h2>YOUR FRIEND</h2>
+            <h2>FOOD HUB</h2>
+        </div>
+
+        <div class="footerbox">
+            <div class="contactbox">
+                <div class="solink">
+                    <a href="#" class="s"><i class="fa-brands fa-facebook"></i></a>
+                </div>
+                <div class="solink">
+                    <a href="#" class="s"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+                <div class="solink">
+                    <a href="#" class="s"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+                <div class="solink">
+                    <a href="#" class="s"><i class="fa-solid fa-paper-plane"></i></a>
+                </div>
+                <div class="solink">
+                    <a href="#" class="s"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <h2 class="foodlogo">Food Hub</h2>
+            <p class="copyright">&copy;&nbsp;2023Copyright:Foodhub.com</p>
+
+        </div>
+        
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,331 @@
+body{
+    overflow-x: hidden;
+    background: #E9B384
+}
+
+.box1{
+    width: 1518px;
+    height: 730px;
+    left: -8px;
+    top: -15px;
+    position: absolute;
+    background: #FBB03F;
+}
+
+.box2{
+    width: 999px;
+    height: 999px;
+    left: 752px;
+    top: -164px;
+    position: absolute;
+    background: #F79400;
+    border-radius: 9999px;
+}
+
+.box3{
+    width: 335px;
+    height: 324px;
+    left: -55px;
+    top: -137px;
+    position: absolute;
+    background: #F79400;
+    border-radius: 9999px;
+}
+
+.logo{
+    width: 100%;
+    height: 100%;
+    left: 50px;
+    top: 6px;
+    color: black;
+    font-size: 48px;
+    font-family: Lily Script One;
+    font-weight: 400;
+    word-wrap: break-word;
+    position: absolute;
+    z-index: 0;
+}
+
+#Soda_Cup{
+    width: 155.92px;
+    height: 160.97px;
+    left: 70px;
+    top: 464.74px;
+    position: absolute;
+    transform: rotate(-14.58deg);
+    transform-origin: 0 0;
+}
+
+#Glass_Drink{
+    width: 115.64px;
+    height: 115.72px;
+    left: 1209px;
+    top: 93.83px;
+    position: absolute;
+    transform: rotate(0deg);
+    transform-origin: 0 0;
+}
+
+#Drumstick{
+    width: 136px;
+    height: 140px;
+    left: 570px;
+    top: 187.43px;
+    position: absolute;
+    transform: rotate(-143.51deg);
+    transform-origin: 0 0;
+    filter: blur(4px);
+}
+
+#Soda_Can{
+    width: 135px;
+    height: 132px;
+    left: 1350.51px;
+    top: 469.56px;
+    position: absolute;
+    transform: rotate(66.11deg);
+    transform-origin: 0 0;
+}
+
+#Donut{
+    width: 116px;
+    height: 114px;
+    left: 91px;
+    top: 139px;
+    position: absolute;
+    filter: blur(4px);
+}
+
+#Hot{
+    width: 63px;
+    height: 79px;
+    left: 467px;
+    top: 507.58px;
+    position: absolute;
+    transform: rotate(-12.45deg);
+    transform-origin: 0 0;
+    filter: blur(4px);
+}
+
+#Sandwich{
+    width: 110px;
+    height: 109px;
+    left: 790px;
+    top: 396px;
+    position: absolute;
+}
+
+#Friess{
+    width: 99px;
+    height: 105px;
+    left: 896px;
+    top: 107px;
+    position: absolute;
+    filter: blur(4px);
+}
+
+.signup{
+    width: 400px;
+    height: 430px;
+    left: 236px;
+    top: 173px;
+    position: absolute;
+    border-radius: 25px;
+    border: 1px black solid;
+}
+
+#cap{
+    width: 201px;
+    height: 44px;
+    top: -15px;
+    padding-left: 130px;
+    position: absolute;
+    color: white;
+    font-size: 36px;
+    font-family: Sansita;
+    font-weight: 400;
+    letter-spacing: 1px;
+    text-shadow: 3px 3px #F79400;
+}
+
+button {
+    width:45%;
+    padding:7px;
+    margin-top:20px;
+    margin-left: 80px;
+    border-radius:7px;
+    font-size:15px;
+    font-family: 'Inter';
+    background-color: #FFE710;
+    border: none;
+    transition: 0.3s;
+    transition-property: background;
+}
+button:hover {
+    background-color:lavender;
+}
+::placeholder {
+    color:rgb(232, 241, 232);
+    font-size:17px;
+    font-weight:320;
+}
+
+button a{
+    text-decoration: none;
+    color: #333;
+}
+
+.login-p {
+    font-family: sans-serif;
+    padding-top: 10px;
+    padding-left: 55px;
+}
+
+.login-p a{
+    color: blue;
+    transition: 0.3s;
+}
+
+.login-p a:hover{
+    color: white;
+}
+
+form{
+    margin-top: 90px;
+    margin-left: 40px;
+}
+
+input{
+    outline: none;
+    margin-bottom: 20px;
+    font-family: 'Inter';
+    color:white;
+    font-size:14px;
+    font-weight:bold;
+    width:80%;
+    padding:8px;
+    background:transparent;
+    border-top:none;
+    border-right:none;
+    border-left:2.5px solid white;
+    border-bottom:2.5px solid white;
+}
+
+.image-show{
+    scale: 80%;
+    margin-left: 650px;
+    margin-top: -430px;
+    width:450px;
+    height:330px;
+}
+
+.image-showh{
+    color:white;
+    font-size:35px;
+    margin-bottom: 0px;
+    font-family: 'Kalam';
+    text-shadow: 3px 3px #ff812d;
+}
+
+.container{
+    width:450px;
+    height:300px;
+    border-radius:30px;
+    box-shadow: 2px 2px 10px #333;
+    overflow: hidden;
+}
+
+.images{
+    width:450px;
+    height:300px;
+}
+
+.wapper{
+    display: flex;
+    animation: slide 16s infinite;
+}
+
+@keyframes slide{
+    0%{
+        transform: translateX(0);
+    }
+    25%{
+        transform: translateX(0);
+    }
+    30%{
+        transform: translateX(-100%);
+    }
+    50%{
+        transform: translateX(-100%);
+    }
+    55%{
+        transform: translateX(-200%);
+    }
+    75%{
+        transform: translateX(-200%);
+    }
+    80%{
+        transform: translateX(-300%);
+    }
+    100%{
+        transform: translateX(-300%);
+    }
+}
+
+.footer{
+    width: 1527px;
+    height: 320px;
+    top: 710px;
+    background: #E9B384;
+    position: absolute;
+    z-index: 0;
+}
+
+.footerp{
+    display: flex;
+    margin: 40px;
+    font-family: sans-serif;
+}
+
+#footer_logo{
+    font-size: 48px;
+    font-family: Lily Script One;
+    font-weight: 400;
+    margin-top: 80px;
+    padding-left: 30px;
+    padding-right: 100px;
+}
+
+.why{
+    padding-left: 80px;
+    border-left: 2px solid #333;
+    padding-right: 100px;
+}
+
+#whylist{
+    line-height: 27px;
+}
+
+.social{
+    padding-left: 80px;
+    border-left: 2px solid #333;
+}
+
+.social ul{
+    list-style-type: none;
+    line-height: 27px;
+}
+
+.social ul li a{
+    text-decoration: none;
+    color: blue;
+}
+
+.link i{
+    margin-right: 7px;
+}
+
+.copyright{
+    padding-left: 65px;
+    margin-top: -147px;
+}
